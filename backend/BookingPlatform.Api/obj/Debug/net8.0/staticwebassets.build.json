@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "ahRh+ht1Oox8ItJHyxHGOSEHB6deek67ygjOE6e3ua8=",
+  "Source": "BookingPlatform.Api",
+  "BasePath": "_content/BookingPlatform.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
