@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BookingPlatform.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f839345a99712bb618c3479362116c04d5c2d981")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c5c4289038465d66ad0bdd4c664085515a2b67ff")]
 [assembly: System.Reflection.AssemblyProductAttribute("BookingPlatform.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BookingPlatform.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
